@@ -32,6 +32,11 @@ DAL реализован на хранимых процедурах SQL Server.
   </cacheSettingsSection>`
 
 
+Примеры экранов:
+
+![](https://disk.yandex.ru/a/K5DaGKKzqTJ48/56f44a483a036008b42b48c9)
+
+
 
 
 
