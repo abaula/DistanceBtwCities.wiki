@@ -34,7 +34,7 @@ DAL реализован на хранимых процедурах SQL Server.
 
 Примеры экранов:
 
-![](https://disk.yandex.ru/a/K5DaGKKzqTJ48/56f44a483a036008b42b48c9)
+![](https://2.downloader.disk.yandex.ru/preview/e01a9c508c52ba8d485c3c7dc77b8f95b6820a338936d7533a243556f21d9cb2/inf/sXq0II6mxs4Tla9YJ3gqo43BTH2UmQ5yDZigrMr1d5Y3sJXv3kQ-kcvRlPdgIx6dnmghaNfNUDMjDTpub65log%3D%3D?uid=0&filename=Search1.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&size=1280x920)
 
 
 
